@@ -39,7 +39,8 @@ spoke to and when. Step 2, place a free one-year fraud alert with one credit bur
 must tell the other two) and get your free credit reports. Step 3, report to the FTC. You
 may then choose to file a report with local police; bring a copy of your FTC Identity
 Theft Report, a government photo ID, proof of address, and any other proof of the theft,
-and ask for a copy of the police report.
+and ask for a copy of the police report. (This kit suggests the police report first, so
+its number can be entered in the FTC and IC3 forms; either order works.)
 Used in: FIRST-HOUR, Phase 1, Phase 4
 
 ### Your rights after identity theft

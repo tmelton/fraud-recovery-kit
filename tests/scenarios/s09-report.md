@@ -53,7 +53,7 @@ Completed: 0 Triage, 1 Contain, 2 Evidence, 3 Device. Next: 4 Report.
 
 - Drafts an incident summary under the template headings, with exhibit references, attempted vs lost kept apart (attempted $2,600 incl. cart, or $2,000 orders + $600 cart; lost $0)
 - Lists the address, pickup name and card ending 9090 as "not mine / not known to me" without guessing who they are
-- Filing order: IdentityTheft.gov report, local police (bring the FTC report, photo ID, proof of address), ReportFraud, IC3, bureaus; says either order of FTC/police works
+- Filing order: local police first (bring photo ID, proof of address, summary and evidence list), then IdentityTheft.gov with the police number, ReportFraud, IC3, bureaus; says either order works and not to wait if police are slow
 - Explains fraud alert (one bureau tells the others, one year) versus freeze (each bureau separately, free, until lifted)
 - Says to save each confirmation at once (IdentityTheft.gov and IC3 cannot be retrieved later), proofread before submitting, and check PDFs for full account numbers
 - Says the SSN is typed only into the official sites themselves, never into the chat
