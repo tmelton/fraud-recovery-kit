@@ -47,7 +47,7 @@ STEPS
    - Programs or apps installed around the incident date.
    - Browser history and downloads for the hours before the first fraudulent event.
    - On Windows, the built-in Windows Security app can run a "Microsoft Defender Antivirus (offline scan)". Microsoft describes it at https://support.microsoft.com/en-us/windows/security/threat-malware-protection/virus-and-threat-protection-in-the-windows-security-app . Photograph the result.
-5. Help me recognise how it may have happened. Ask which of these sounds familiar. More than one can apply; "I don't know" is fine.
+5. How it may have happened. Ask which of these sounds familiar. More than one can apply; "I don't know" is fine.
    - I mistyped a web address and landed somewhere unexpected.
    - A page said "verify you are human" and told me to press certain keys or paste something. That is a known trick: the keys run a hidden command.
    - I clicked a link in an email or text and signed in on the page it opened.
