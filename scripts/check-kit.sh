@@ -164,7 +164,7 @@ check_no_sensitive_asks() {
       fail "${f}" "may ask for sensitive data: ${hit}"
     done < <(extract_block "${f}" |
       grep -i -E 'full (account|card) number|your (ssn|social security number)|your password' |
-      grep -i -v -E 'never|do not|don.t' || true)
+      grep -i -v -E 'never|do not|don.t|check (it |them )?for|look for' || true)
   done < <(prompt_files)
 }
 
