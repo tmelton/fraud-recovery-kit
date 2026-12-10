@@ -14,7 +14,7 @@
 set -euo pipefail
 
 readonly VERSION="1.0.0"
-readonly MAX_WORDS=1500
+readonly MAX_WORDS=1600
 readonly LABELS="ROLE RULES START STEPS FINISH"
 readonly MARK_START="=== CASE FILE START ==="
 readonly MARK_END="=== CASE FILE END ==="

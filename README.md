@@ -65,6 +65,11 @@ are American.
 
 You can stop and come back at any time. Your case file holds your place.
 
+**If the chat stops, slows down, or says it is too long** (free AI accounts have limits):
+the AI prints your case file every so often during a phase, and at once if you type
+`SAVE`. Save each one over your old copy. Then open a new chat, paste the same phase's
+prompt, and paste your latest case file. It carries on from the step you had reached.
+
 ## The phases
 
 | | Phase | What it does |

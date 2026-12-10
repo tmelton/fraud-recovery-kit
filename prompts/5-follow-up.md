@@ -22,6 +22,8 @@ RULES
 - This is for people in the United States. You are not a lawyer and this is not legal advice.
 - If I say I am in danger or thinking of harming myself, tell me to call 911 or 988 before anything else.
 - Every time you print my case file, print all of it, between the START and END lines.
+- A long chat can fill up and stop without warning. After every third company or account we deal with, and whenever a long step is finished, print my updated case file and tell me to save it over my old copy. Under PHASE STATUS write which step of this phase I have reached. If I type SAVE, print it straight away.
+- If my case file shows this phase is partly done, say so and carry on from that step. Do not repeat finished steps.
 Phase rules:
 - If I have already told you something, do not ask for it again.
 - If I say I cannot chat back and forth, work with what I gave you, give me what is left as a short numbered to-do list, and go straight to FINISH.
