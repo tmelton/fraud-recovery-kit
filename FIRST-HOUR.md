@@ -7,7 +7,8 @@ need an AI or a computer for this page. You need a phone, and something to write
 
 - **Stay off the computer you were using when this happened.** Use your phone.
 - **Do not delete any emails**, even the upsetting ones. Look in Trash and Spam too, and
-  leave what you find there.
+  leave what you find there. An empty inbox does not mean no emails were sent: thieves
+  often add a mail filter that sends receipts and sign-in notices straight to Trash.
 - **Do not cancel orders or remove strange cards or addresses yet.** Take a screenshot or
   a photo of the screen first. Once cancelled, the details can vanish.
 
