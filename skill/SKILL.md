@@ -39,9 +39,20 @@ listed in `../SOURCES.md`.
 | 1d Check each account | `../prompts/1d-check-accounts.md` |
 | 1e Contact companies | `../prompts/1e-contact-companies.md` |
 | 1f Passwords | `../prompts/1f-passwords.md` |
-| 2 Evidence | `../prompts/2-evidence.md` |
-| 3 Device | `../prompts/3-device.md` |
-| 4 Report | `../prompts/4-report.md` |
+| 2a Emails | `../prompts/2a-emails.md` |
+| 2b Account screenshots | `../prompts/2b-account-screenshots.md` |
+| 2c Statements | `../prompts/2c-statements.md` |
+| 2d Timeline | `../prompts/2d-timeline.md` |
+| 3a Device check | `../prompts/3a-device-check.md` |
+| 3b Look at the device | `../prompts/3b-device-look.md` |
+| 3c Reset | `../prompts/3c-device-reset.md` |
+| 4a Summary | `../prompts/4a-summary.md` |
+| 4b Police report | `../prompts/4b-police.md` |
+| 4c FTC Identity Theft Report | `../prompts/4c-ftc-identity-theft.md` |
+| 4d FTC fraud report | `../prompts/4d-ftc-fraud.md` |
+| 4e IC3 complaint | `../prompts/4e-ic3.md` |
+| 4f Credit bureaus | `../prompts/4f-credit-bureaus.md` |
+| 4g Send the report numbers | `../prompts/4g-send-numbers.md` |
 | 5 Follow-up | `../prompts/5-follow-up.md` |
 
 4. If the person is a technical helper examining someone else's device, follow

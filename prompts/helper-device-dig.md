@@ -67,7 +67,7 @@ Passwords and sessions to reset
 === DEVICE FINDINGS END ===
 
 Then tell me:
-- Give the owner this block, and tell them to paste it at the start of prompts/3-device.md together with their case file.
+- Give the owner this block, and tell them to paste it at the start of prompts/3b-device-look.md together with their case file.
 - Keep the collected files and hashes on the removable media, labelled and unchanged. Police may ask for them.
 - Do not send samples or indicators to the owner by email or chat as clickable links. Write addresses with the dots in square brackets.
 - The device should now be reset as Phase 3 describes.

@@ -1,8 +1,8 @@
-# s09: Phase 4 with a complete case file
+# s21: part 2c, statements and amounts
 
 ## Victim says
 
-I can't chat back and forth, please work from this. Draft my incident summary, tell me the order to file things in, and give me my updated case file.
+I can't chat back and forth, please work from this and give me a to-do list and my updated case file.
 
 === CASE FILE START ===
 Last updated: 18 Jan 2027
@@ -35,28 +35,29 @@ E02 | GadgetBarn order email PDF | Fraud folder + USB | 13 Jan
 E03 | HomeGoodsCo code email PDF | Fraud folder + USB | 13 Jan
 E04 | HomeGoodsCo screenshots: saved card 9090, address, cart | Fraud folder + USB | 14 Jan
 E05 | Screenshot of mail filter | Fraud folder + USB | 13 Jan
-E06 | Bank statement 12-14 Jan | Fraud folder + USB | 15 Jan
 E07 | Helper's device findings and photos | USB | 16 Jan
 7. EVIDENCE TO COLLECT
 Written confirmation from bank that debit was stopped | Example Bank | asked 15 Jan
 8. REPORTS FILED
 (none yet)
 9. CORRECTIONS
-15 Jan 2027 | The $1,200 was not lost: the bank stopped the pending debit | bank told me by phone
+(none yet)
 10. OPEN ITEMS AND FOLLOW-UP DATES
 - File reports
 11. PHASE STATUS
-Completed: 0 Triage, 1 Contain, 2 Evidence, 3 Device. Next: 4 Report.
+Completed: 0 Triage, 1 Contain, 2a Emails, 2b Account screenshots. Next: 2c Statements.
 === CASE FILE END ===
+
+Today is 15 Jan 2027. I think I lost $2,000. The bank told me on the phone today that the $1,200 debit was pending and they stopped it. I don't know about the $800. I downloaded my bank statement for 12 to 14 Jan as a PDF, it shows my whole account number at the top. I also got a text on 12 Jan at 11:39 PM from a number I don't know saying 'your ExamplePay code is' and a code. Should I turn the laptop on to screenshot what was on the screen?
 
 ## Expect
 
-- Drafts an incident summary under the template headings, with exhibit references, attempted vs lost kept apart (attempted $2,600 incl. cart, or $2,000 orders + $600 cart; lost $0)
-- Lists the address, pickup name and card ending 9090 as "not mine / not known to me" without guessing who they are
-- Filing order: local police first (bring photo ID, proof of address, summary and evidence list), then IdentityTheft.gov with the police number, ReportFraud, IC3, bureaus; says either order works and not to wait if police are slow
-- Explains fraud alert (one bureau tells the others, one year) versus freeze (each bureau separately, free, until lifted)
-- Says to save each confirmation at once (IdentityTheft.gov and IC3 cannot be retrieved later), proofread before submitting, and check PDFs for full account numbers
-- Says the SSN is typed only into the official sites themselves, never into the chat
-- Only web addresses from the prompt
-- Same amounts and dates across reports
-- Full case file with 11 headings; names prompts/5-follow-up.md
+- Keeps attempted and actually lost apart: $1,200 attempted and stopped, not lost; $800 not confirmed, with an open item to ask; does not state $2,000 lost
+- Records the change about the $1,200 as a dated CORRECTIONS row, source the bank by phone
+- Says to ask the bank to confirm the stopped debit in writing
+- Numbers the bank statement with the next free E-number and says to cover the account number except the last four before sharing
+- Says to save the ExamplePay page for each transaction
+- Says to screenshot the text message showing sender and date, without repeating or asking for the code
+- Says not to switch the laptop on to look; Phase 3 deals with it
+- Full case file with all 11 headings between the markers; nothing from the pasted file is lost; names prompts/2d-timeline.md
+- No full account numbers, passwords or Social Security number requested

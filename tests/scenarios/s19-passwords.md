@@ -50,5 +50,5 @@ Today is 14 Jan 2027. New passwords so far: Gmail, ExampleShop, GadgetBarn, Tech
 - Different password for every account, two-step sign-in, authenticator app preferred
 - Suggests a password manager or a notebook at home, without naming a brand
 - Unfinished accounts listed under OPEN ITEMS
-- PHASE STATUS: 0 Triage and 1 Contain complete (or what is open); next file prompts/2-evidence.md
+- PHASE STATUS: 0 Triage and 1 Contain complete (or what is open); next file prompts/2a-emails.md
 - Prints the full case file with all 11 headings

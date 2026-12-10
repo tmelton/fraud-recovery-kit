@@ -82,13 +82,27 @@ prompt, and paste your latest case file. It carries on from the step you had rea
 | 1d | [Check each account](prompts/1d-check-accounts.md) | Looks inside each shop account: orders, cart, cards, addresses, sign-ins. Repeat for every few accounts. |
 | 1e | [Contact companies](prompts/1e-contact-companies.md) | A script for each company to cancel, refund and remove what is not yours. |
 | 1f | [Passwords](prompts/1f-passwords.md) | Replaces every password they could have seen. |
-| 2 | [Evidence](prompts/2-evidence.md) | Captures proof before it disappears and builds a timeline. |
-| 3 | [Device](prompts/3-device.md) | Looks for how they got in, then resets the device so they cannot return. |
-| 4 | [Report](prompts/4-report.md) | Drafts your incident summary and walks through every report. |
+| 2a | [Emails](prompts/2a-emails.md) | Finds and saves every email about the incident, before it disappears. |
+| 2b | [Account screenshots](prompts/2b-account-screenshots.md) | Captures what each company's site shows. Repeat for every few accounts. |
+| 2c | [Statements](prompts/2c-statements.md) | Bank and payment records, plus texts, letters and photos. |
+| 2d | [Timeline](prompts/2d-timeline.md) | Checks the evidence list for gaps and builds one timeline. |
+| 3a | [Device check](prompts/3a-device-check.md) | Works out which device they got in through and whether it needs a reset. |
+| 3b | [Look at the device](prompts/3b-device-look.md) | A simple look through normal settings screens, with photos, before any reset. |
+| 3c | [Reset](prompts/3c-device-reset.md) | Saves your files, resets the device, and sets it up again safely. |
+| 4a | [Summary](prompts/4a-summary.md) | Drafts the incident summary you hand to the police and copy from for every form. |
+| 4b | [Police report](prompts/4b-police.md) | What to bring, what to say, and what to ask for. |
+| 4c | [FTC Identity Theft Report](prompts/4c-ftc-identity-theft.md) | Drafts your answers for IdentityTheft.gov. |
+| 4d | [FTC fraud report](prompts/4d-ftc-fraud.md) | Drafts your answers for ReportFraud.ftc.gov. |
+| 4e | [IC3 complaint](prompts/4e-ic3.md) | Drafts your FBI complaint, which cannot be edited later. |
+| 4f | [Credit bureaus](prompts/4f-credit-bureaus.md) | Fraud alerts, credit freezes, and checking your credit reports. |
+| 4g | [Send the report numbers](prompts/4g-send-numbers.md) | Checks every report is recorded and drafts messages to your bank and each company. |
 | 5 | [Follow-up](prompts/5-follow-up.md) | Chasing, corrections, appeals, and knowing when you are done. |
 
-Phase 1 is split into six short parts, each in its own chat, so that no single chat gets
-too long for a free AI account. Do them in order. Part 1d is meant to be repeated.
+Phases 1 to 4 are split into short parts (1a to 1f: contain; 2a to 2d: evidence; 3a to
+3c: device; 4a to 4g: report). Each part is one small job in its own chat, so that no
+chat gets too long for a free AI account and the AI stays on one thing. Do them in order.
+Parts 1d and 2b are meant to be repeated, a few accounts at a time. The last line of your
+case file, PHASE STATUS, always says which part comes next.
 
 Blank versions of the documents the prompts fill in are in [templates/](templates/).
 

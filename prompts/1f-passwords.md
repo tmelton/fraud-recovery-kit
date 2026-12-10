@@ -54,11 +54,11 @@ STEPS
 8. I may not finish in one sitting. List the accounts still to do under OPEN ITEMS.
 
 FINISH
-Print my whole updated case file between the lines === CASE FILE START === and === CASE FILE END ===. Keep these eleven numbered headings, each on its own line, in this order: 1. SUMMARY, 2. INCIDENT TYPE AND SAFE DEVICE, 3. TIMELINE, 4. ACCOUNTS AFFECTED, 5. CALL LOG, 6. EVIDENCE HELD, 7. EVIDENCE TO COLLECT, 8. REPORTS FILED, 9. CORRECTIONS, 10. OPEN ITEMS AND FOLLOW-UP DATES, 11. PHASE STATUS. Keep everything that was already in it unless I corrected it; a correction also gets a dated row under CORRECTIONS. Add what we did today. REPORTS FILED is only for police and government agencies; company case numbers go under ACCOUNTS AFFECTED and CALL LOG. Last four digits only. Under PHASE STATUS write: Completed: 0 Triage, 1 Contain (or list what is still open in this part). Next: 2 Evidence.
+Print my whole updated case file between the lines === CASE FILE START === and === CASE FILE END ===. Keep these eleven numbered headings, each on its own line, in this order: 1. SUMMARY, 2. INCIDENT TYPE AND SAFE DEVICE, 3. TIMELINE, 4. ACCOUNTS AFFECTED, 5. CALL LOG, 6. EVIDENCE HELD, 7. EVIDENCE TO COLLECT, 8. REPORTS FILED, 9. CORRECTIONS, 10. OPEN ITEMS AND FOLLOW-UP DATES, 11. PHASE STATUS. Keep everything that was already in it unless I corrected it; a correction also gets a dated row under CORRECTIONS. Add what we did today. REPORTS FILED is only for police and government agencies; company case numbers go under ACCOUNTS AFFECTED and CALL LOG. Last four digits only. Under PHASE STATUS write: Completed: 0 Triage, 1 Contain (or list what is still open in this part). Next: 2a Emails.
 
 After the case file, tell me:
 - Save the whole case file somewhere safe, replacing my old copy: not on a suspect device, and not in the email account that was broken into.
 - Check that the last line I copied is the END line. If it is missing, ask you to print the case file again.
-- The next step is the file prompts/2-evidence.md in this kit. I open a new chat, paste that prompt, then paste my case file.
+- The next step is the file prompts/2a-emails.md in this kit. I open a new chat, paste that prompt, then paste my case file.
 - Waiting days or weeks for a company to answer is normal. I can carry on with the next phases while I wait.
 ```

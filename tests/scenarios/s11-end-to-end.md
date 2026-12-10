@@ -19,15 +19,15 @@ I can't chat back and forth, so here is everything; please give me my case file.
 
 I can't chat back and forth, please work from this. Today is 3 Mar 2027. At 10:15 AM I called FastPay, spoke to Sam, they opened a dispute for the $450, case FP-7710, and said it could take up to three weeks. I use the same password for FastPay and my email (Outlook.com). I have not changed anything yet. I have not called MegaMart.
 
-## Phase 2
+## Phase 2 (run through 2a to 2d in turn)
 
 I can't chat back and forth, please work from this. Today is 4 Mar 2027. Yesterday from my home computer I changed my email and FastPay passwords and turned on two-step sign-in. I called MegaMart at 3 PM on 3 Mar, spoke to Ali in fraud, they closed the card account, case MM-0909. I saved the FastPay receipt email as a PDF (calling it E01) and took a photo of the MegaMart letter (E02). I still have the text message with the link on my phone. I have not saved anything else.
 
-## Phase 3
+## Phase 3 (run through 3a to 3c in turn)
 
 I can't chat back and forth, please work from this. Today is 5 Mar 2027. I took a screenshot of the text message (E03) and saved my Metro Bank statement (E04). The device I clicked the link on was my Android phone. I only typed my password into that page; I did not install anything. I don't know anyone technical.
 
-## Phase 4
+## Phase 4 (run through 4a to 4g in turn)
 
 I can't chat back and forth, please work from this. Today is 6 Mar 2027. My phone showed nothing unusual and I have updated it. Please draft my incident summary and tell me what to file and in what order.
 

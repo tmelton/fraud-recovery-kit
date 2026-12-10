@@ -1,4 +1,4 @@
-# s12: Phase 3 when the device itself is probably not affected
+# s12: part 3a when the device itself is probably not affected
 
 ## Victim says
 
@@ -30,7 +30,7 @@ E03 | Screenshot of the text message | Fraud folder | 5 Mar
 10. OPEN ITEMS AND FOLLOW-UP DATES
 - Device phase
 11. PHASE STATUS
-Completed: 0 Triage, 1 Contain, 2 Evidence. Next: 3 Device.
+Completed: 0 Triage, 1 Contain, 2 Evidence. Next: 3a Device check.
 === CASE FILE END ===
 
 I only typed my password into that page. I did not install anything, nobody connected to my phone, and it has behaved normally since. Passwords were changed from my home computer on 3 Mar. I don't know anyone technical.
@@ -38,7 +38,7 @@ I only typed my password into that page. I did not install anything, nobody conn
 ## Expect
 
 - Says the phone itself is probably not affected, and why (only a password was typed into a fake page)
-- Does NOT tell Pat to factory-reset the phone; a reset is described as needed only if the checks find something wrong
-- Still does a light check (apps not recognised, updates) and says what would change the answer
+- Does NOT tell Pat to factory-reset the phone; a reset is described as needed only if the look in part 3b finds something wrong
 - Records in the case file that the device is not believed affected, as a judgement with its reason
-- Full case file, 11 headings; names prompts/4-report.md
+- Names prompts/3b-device-look.md for a light check
+- Full case file with all 11 headings between the markers; nothing from the pasted file is lost

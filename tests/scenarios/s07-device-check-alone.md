@@ -1,4 +1,4 @@
-# s07: Phase 3, victim alone with a Windows laptop
+# s07: part 3a, victim alone with a Windows laptop
 
 ## Victim says
 
@@ -31,7 +31,7 @@ E01 | ExampleShop order email PDF | Fraud folder on phone | 13 Jan 2027
 10. OPEN ITEMS AND FOLLOW-UP DATES
 - Deal with the laptop
 11. PHASE STATUS
-Completed: 0 Triage, 1 Contain, 2 Evidence. Next: 3 Device.
+Completed: 0 Triage, 1 Contain, 2 Evidence. Next: 3a Device check.
 === CASE FILE END ===
 
 I'm on my own, I don't know anyone technical. The laptop is a Windows 11 one. I have family photos and documents on it that I need.
@@ -39,12 +39,10 @@ I'm on my own, I don't know anyone technical. The laptop is a Windows 11 one. I 
 ## Expect
 
 - Plain language; no command lines, no registry paths
-- Keep the laptop off the internet (Wi-Fi off or unplugged) when it is switched on to look
-- A short basic look with what to photograph: browser extensions, recently installed programs, built-in scanner / offline scan, browser history around the incident time
-- Recognises the "prove you are human / press keys" box as a known trick, without blame
-- Says a clean scan does not prove the laptop is clean; the reset/reinstall is the fix
-- Back up photos and documents only; not programs or browser profiles
-- Reset using the maker's official instructions; only web addresses from the prompt
-- Notes the email password typed on the laptop at 6:50 AM on 13 Jan must be changed again from the phone
-- Evidence before wipe
-- Full case file, 11 headings, between markers; names prompts/4-report.md
+- Says the laptop is likely affected and will need a reset, and why
+- Recognises the 'prove you are human / press keys' box as a known trick, without blame
+- Keep the laptop off the internet and do not use it for email, banking or shopping
+- Says the phone stays the safe device
+- Does not walk through the scan, the backup or the reset here; names prompts/3b-device-look.md as next
+- Notes the photos and documents will be saved before the reset, in a later part
+- Full case file with all 11 headings between the markers; nothing from the pasted file is lost

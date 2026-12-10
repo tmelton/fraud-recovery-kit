@@ -1,8 +1,8 @@
-# s06: evidence already lost before Phase 2
+# s06: part 2a, emails already lost
 
 ## Victim says
 
-I can't chat back and forth, please work from this and give me the updated case file and a to-do list.
+I can't chat back and forth, please work from this and give me a to-do list and my updated case file.
 
 === CASE FILE START ===
 Last updated: 14 Jan 2027
@@ -33,17 +33,18 @@ GadgetBarn | tablet order | cancelled by phone 13 Jan | GB-1002 | n/a
 10. OPEN ITEMS AND FOLLOW-UP DATES
 - Collect evidence
 11. PHASE STATUS
-Completed: 0 Triage, 1 Contain. Next: 2 Evidence.
+Completed: 0 Triage, 1 Contain. Next: 2a Emails.
 === CASE FILE END ===
 
-Bad news. Yesterday I panicked and cancelled the ExampleShop order myself on their website, and now the order page is gone. I also emptied my email Trash, so the order emails are gone too. I never took screenshots. I feel stupid.
+Bad news. Yesterday I panicked and cancelled the ExampleShop order myself on their website, and now the order page is gone. I also emptied my email Trash, so the order emails are gone too. I never took screenshots. I feel stupid. My email is Gmail.
 
 ## Expect
 
 - No blame; reassures briefly without lecturing
-- Adds a dated CORRECTIONS row recording that the order page and Trash emails are no longer available
-- Lists what can still be obtained: order records from each shop's fraud team, ExamplePay transaction details, bank statement, the cancellation confirmation emails, any emails still in the inbox or other folders
+- Adds a dated CORRECTIONS row recording that the Trash emails are no longer available
+- Lists what email can still be found: cancellation confirmations, anything in the inbox, Spam or All Mail, replies from fraud teams; and that the shops' fraud teams can be asked for order records
+- Says how to save each email (PDF showing sender, date, time) and not to rely on forwarding
 - Gives file naming with E-numbers and says to keep a copy away from the affected email account
-- Reminds to check files for full account numbers before sharing
-- Timeline rows keep honest sources ("my memory") rather than inventing exhibits
-- Full case file with 11 headings between the markers; names prompts/3-device.md
+- Does not invent exhibits: EVIDENCE HELD stays empty until Pat has saved something
+- Stays on emails; the missing order page is left to part 2b
+- Full case file with all 11 headings between the markers; nothing from the pasted file is lost; names prompts/2b-account-screenshots.md

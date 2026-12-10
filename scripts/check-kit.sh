@@ -64,7 +64,12 @@ check_required_files() {
     prompts/1b-payment-services.md prompts/1c-email.md \
     prompts/1d-check-accounts.md prompts/1e-contact-companies.md \
     prompts/1f-passwords.md \
-    prompts/2-evidence.md prompts/3-device.md prompts/4-report.md \
+    prompts/2a-emails.md prompts/2b-account-screenshots.md \
+    prompts/2c-statements.md prompts/2d-timeline.md \
+    prompts/3a-device-check.md prompts/3b-device-look.md \
+    prompts/3c-device-reset.md prompts/4a-summary.md prompts/4b-police.md \
+    prompts/4c-ftc-identity-theft.md prompts/4d-ftc-fraud.md prompts/4e-ic3.md \
+    prompts/4f-credit-bureaus.md prompts/4g-send-numbers.md \
     prompts/5-follow-up.md prompts/helper-device-dig.md \
     templates/case-file.md templates/call-log.md templates/evidence-list.md \
     templates/incident-summary.md skill/SKILL.md \
