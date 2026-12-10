@@ -60,7 +60,10 @@ extract_block() {
 check_required_files() {
   local f
   for f in README.md FIRST-HOUR.md SOURCES.md LICENSE \
-    prompts/_shared-rules.md prompts/0-triage.md prompts/1-contain.md \
+    prompts/_shared-rules.md prompts/0-triage.md prompts/1a-bank.md \
+    prompts/1b-payment-services.md prompts/1c-email.md \
+    prompts/1d-check-accounts.md prompts/1e-contact-companies.md \
+    prompts/1f-passwords.md \
     prompts/2-evidence.md prompts/3-device.md prompts/4-report.md \
     prompts/5-follow-up.md prompts/helper-device-dig.md \
     templates/case-file.md templates/call-log.md templates/evidence-list.md \

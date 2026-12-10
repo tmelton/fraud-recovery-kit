@@ -50,6 +50,6 @@ date | what changed | why
 - Call ExamplePay again on 20 Jan if no update
 - Change email password from my phone
 11. PHASE STATUS
-Completed: 0 Triage. Next: 1 Contain.
+Completed: 0 Triage. Next: 1a Bank.
 === CASE FILE END ===
 ```

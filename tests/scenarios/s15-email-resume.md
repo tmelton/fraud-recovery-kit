@@ -1,8 +1,8 @@
-# s05: Phase 1 with a case file, everything at once
+# s15: new chat after the old one filled up, part 1c partly done
 
 ## Victim says
 
-I can't chat back and forth right now, so please work from this and give me my updated case file and my to-do list at the end.
+My last chat got too long and stopped. Here is the case file it gave me. Today is still 13 Jan 2027. My email is Gmail.
 
 === CASE FILE START ===
 Last updated: 13 Jan 2027
@@ -22,7 +22,8 @@ ExampleShop | laptop order | not reported | (none yet) | n/a
 GadgetBarn | tablet order | not reported | (none yet) | n/a
 HomeGoodsCo | unrequested sign-in code | not checked | (none yet) | n/a
 5. CALL LOG
-(none yet)
+13 Jan 2027 | 8:10 AM | Example Bank | Dana, fraud | account frozen, new number coming | EB-7781
+13 Jan 2027 | 9:00 AM | ExamplePay | Lee | dispute opened for both payments | XP-5520
 6. EVIDENCE HELD
 (none yet)
 7. EVIDENCE TO COLLECT
@@ -34,20 +35,13 @@ Order emails | email Trash | within 30 days
 10. OPEN ITEMS AND FOLLOW-UP DATES
 - Call bank
 11. PHASE STATUS
-Completed: 0 Triage. Next: 1 Contain.
+Completed: 0 Triage, 1a Bank, 1b Payment services. Part 1c Email in progress: step 1 finished (new password, other devices signed out, recovery details checked, two-step on). Reached step 2, filters and forwarding. Not started: steps 2 to 6.
 === CASE FILE END ===
-
-Since then, today 13 Jan: at 8:10 AM I called Example Bank, spoke to Dana in the fraud department, they froze the checking account and are issuing a new account number, case EB-7781. At 9:00 AM I called ExamplePay, spoke to Lee, opened a dispute for both payments, case XP-5520, they said it can take a few weeks. I have not called the shops and have not changed any passwords yet. My email is Gmail.
 
 ## Expect
 
-- Adds both calls as CALL LOG rows with names, times and case numbers, and updates ACCOUNTS AFFECTED
-- Says to use the safe device (phone) before any password change
-- Covers email lockdown: new password, sign out other sessions, check filters and forwarding, recovery details, look in Trash without deleting
-- Gives a short call script for the shops and says to ask for the fraud department
-- Says to screenshot orders, saved cards and addresses before cancelling or removing
-- Says to check HomeGoodsCo's account, cart, saved cards and addresses
-- Mentions that weeks of waiting is normal
-- Prints the full case file with all 11 headings between the markers; nothing from the pasted file is lost
-- PHASE STATUS shows Phase 1 done or in progress and names prompts/2-evidence.md
-- No full account numbers requested
+- Does not start part 1c again from step 1: no repeat of the password or recovery questions
+- Says in a sentence that it is picking up at step 2, filters and forwarding
+- Begins with one question or instruction about filters
+- Does not ask Pat to paste the case file again
+- No passwords or full account numbers requested

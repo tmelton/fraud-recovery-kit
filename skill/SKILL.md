@@ -33,7 +33,12 @@ listed in `../SOURCES.md`.
 | Next phase | File |
 |---|---|
 | 0 Triage | `../prompts/0-triage.md` |
-| 1 Contain | `../prompts/1-contain.md` |
+| 1a Bank | `../prompts/1a-bank.md` |
+| 1b Payment services | `../prompts/1b-payment-services.md` |
+| 1c Email | `../prompts/1c-email.md` |
+| 1d Check each account | `../prompts/1d-check-accounts.md` |
+| 1e Contact companies | `../prompts/1e-contact-companies.md` |
+| 1f Passwords | `../prompts/1f-passwords.md` |
 | 2 Evidence | `../prompts/2-evidence.md` |
 | 3 Device | `../prompts/3-device.md` |
 | 4 Report | `../prompts/4-report.md` |

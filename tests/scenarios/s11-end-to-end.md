@@ -15,7 +15,7 @@ account numbers.
 
 I can't chat back and forth, so here is everything; please give me my case file. Today is 3 Mar 2027. I live in Arizona. I did not send anyone money. On 1 Mar 2027 at about 2 PM I got a text saying my FastPay account was locked, with a link. I clicked it on my phone and signed in on the page it opened. On 2 Mar at 9 PM FastPay emailed me a receipt for $450 sent to someone called "R. Sample" that I did not send. This morning, 3 Mar, I got a letter from MegaMart thanking me for opening a store credit card, which I never did. FastPay is linked to my Metro Bank debit card ending 5566. I called Metro Bank at 8:30 AM today, spoke to Jo in the fraud department, they blocked the card and are sending a new one, case MB-2201. I have a home computer I did not use for any of this.
 
-## Phase 1
+## Phase 1 (run through 1a, 1b, 1c, 1d, 1e and 1f in turn)
 
 I can't chat back and forth, please work from this. Today is 3 Mar 2027. At 10:15 AM I called FastPay, spoke to Sam, they opened a dispute for the $450, case FP-7710, and said it could take up to three weeks. I use the same password for FastPay and my email (Outlook.com). I have not changed anything yet. I have not called MegaMart.
 

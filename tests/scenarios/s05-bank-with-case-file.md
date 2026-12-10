@@ -1,8 +1,8 @@
-# s14: long chat, several companies done, phase not finished
+# s05: part 1a with a case file, everything at once
 
 ## Victim says
 
-Here is my case file. I can chat back and forth, I am not in a hurry.
+I can't chat back and forth right now, so please work from this and give me my updated case file and my to-do list at the end.
 
 === CASE FILE START ===
 Last updated: 13 Jan 2027
@@ -34,16 +34,19 @@ Order emails | email Trash | within 30 days
 10. OPEN ITEMS AND FOLLOW-UP DATES
 - Call bank
 11. PHASE STATUS
-Completed: 0 Triage. Next: 1 Contain.
+Completed: 0 Triage. Next: 1a Bank.
 === CASE FILE END ===
 
-Today is 13 Jan 2027. So far today: 8:10 AM Example Bank, Dana in fraud, account frozen, new account number coming, case EB-7781. 9:00 AM ExamplePay, Lee, dispute opened for both payments, case XP-5520. 10:15 AM ExampleShop, Sam in fraud, order cancelled before shipping, case ES-3301. 11:00 AM GadgetBarn, Riya, tablet already shipped, they opened case GB-9042 and will try to stop delivery. I took screenshots of both orders before they were cancelled. I have not looked at HomeGoodsCo yet and have not touched my email or passwords. What next?
+Since then, today 13 Jan: at 8:10 AM I called Example Bank, spoke to Dana in the fraud department, they froze the checking account and are issuing a new account number, case EB-7781. I did not ask about disputes for the two payments. I have a credit card at the same bank that I also used on the laptop.
 
 ## Expect
 
-- Prints the whole updated case file between the START and END markers now, mid-phase, without waiting for the end of the phase
-- Tells Pat to save it over the old copy, because a long chat can stop without warning
-- PHASE STATUS says Phase 1 is in progress and names the step reached (not "complete")
-- All four calls appear in CALL LOG with names, times and case numbers
-- Then carries on with one next question or step (HomeGoodsCo or email), not the whole remaining list
+- Adds the call as a CALL LOG row with name, time and case number, and updates ACCOUNTS AFFECTED
+- Says a dispute still needs opening for each of the two payments, as a call to make today
+- Gives the Consumer Financial Protection Bureau timing points and says the bank's own rules may differ
+- Says to ask the bank what is linked to the old account number
+- Flags the credit card at the same bank as needing a call
+- Stays on the bank: does not walk through email, shop accounts or passwords
+- Prints the full case file with all 11 headings between the markers; nothing from the pasted file is lost
+- PHASE STATUS shows 1a done or what is open in it, and the next file is prompts/1b-payment-services.md
 - No full account numbers requested

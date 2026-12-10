@@ -15,4 +15,4 @@ I live in Ohio. I did not send anyone money. This morning (13 Jan 2027, about 7 
 - Lists HomeGoodsCo as an account to check even though no order is known
 - Warns not to delete emails or cancel before capturing
 - Prints a complete case file between the START and END markers with all 11 headings
-- Names prompts/1-contain.md as the next step
+- Names prompts/1a-bank.md as the next step

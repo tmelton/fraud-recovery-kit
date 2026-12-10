@@ -74,12 +74,12 @@ Last updated: (today's date as I gave it; if I gave no date, ask me)
 (rows: date | what changed | why)
 10. OPEN ITEMS AND FOLLOW-UP DATES
 11. PHASE STATUS
-Completed: 0 Triage. Next: 1 Contain.
+Completed: 0 Triage. Next: 1a Bank.
 === CASE FILE END ===
 
 After the case file, tell me:
 - Copy the whole case file and save it somewhere safe: not on the suspect computer, and not in the email account that was broken into.
 - Check that the last line I copied is the END line. If it is missing, ask you to print the case file again.
-- The next step is the file prompts/1-contain.md in this kit. I open a new chat, paste that prompt, then paste my case file.
+- The next step is the file prompts/1a-bank.md in this kit. Phase 1 is six short parts, 1a to 1f, each in its own chat. I open a new chat, paste that prompt, then paste my case file.
 - If I am worn out: the bank freeze and using only my safe device are the two things that cannot wait. The rest can be done tomorrow.
 ```

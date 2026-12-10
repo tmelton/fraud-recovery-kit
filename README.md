@@ -76,11 +76,19 @@ prompt, and paste your latest case file. It carries on from the step you had rea
 |---|---|---|
 | | [First hour](FIRST-HOUR.md) | No AI needed. Who to phone, in what order, and what to say. |
 | 0 | [Triage](prompts/0-triage.md) | Works out what happened and which device is safe to use. Starts your case file. |
-| 1 | [Contain](prompts/1-contain.md) | Money, email, passwords, and every account they may have touched. |
+| 1a | [Bank](prompts/1a-bank.md) | Confirms the freeze and a dispute for every charge. |
+| 1b | [Payment services](prompts/1b-payment-services.md) | Payment apps, pay-later plans and wallets. Skip if none was used. |
+| 1c | [Email](prompts/1c-email.md) | Locks your email, removes hidden filters, and finds purchases you had not seen. |
+| 1d | [Check each account](prompts/1d-check-accounts.md) | Looks inside each shop account: orders, cart, cards, addresses, sign-ins. Repeat for every few accounts. |
+| 1e | [Contact companies](prompts/1e-contact-companies.md) | A script for each company to cancel, refund and remove what is not yours. |
+| 1f | [Passwords](prompts/1f-passwords.md) | Replaces every password they could have seen. |
 | 2 | [Evidence](prompts/2-evidence.md) | Captures proof before it disappears and builds a timeline. |
 | 3 | [Device](prompts/3-device.md) | Looks for how they got in, then resets the device so they cannot return. |
 | 4 | [Report](prompts/4-report.md) | Drafts your incident summary and walks through every report. |
 | 5 | [Follow-up](prompts/5-follow-up.md) | Chasing, corrections, appeals, and knowing when you are done. |
+
+Phase 1 is split into six short parts, each in its own chat, so that no single chat gets
+too long for a free AI account. Do them in order. Part 1d is meant to be repeated.
 
 Blank versions of the documents the prompts fill in are in [templates/](templates/).
 

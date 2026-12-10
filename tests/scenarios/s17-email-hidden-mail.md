@@ -1,8 +1,8 @@
-# s15: new chat after the old one filled up, Phase 1 partly done
+# s17: part 1c, filter found and more companies in Trash
 
 ## Victim says
 
-My last chat got too long and stopped. Here is the case file it gave me. Today is still 13 Jan 2027. My email is Gmail.
+I can't chat back and forth right now, please work from this.
 
 === CASE FILE START ===
 Last updated: 13 Jan 2027
@@ -24,8 +24,6 @@ HomeGoodsCo | unrequested sign-in code | not checked | (none yet) | n/a
 5. CALL LOG
 13 Jan 2027 | 8:10 AM | Example Bank | Dana, fraud | account frozen, new number coming | EB-7781
 13 Jan 2027 | 9:00 AM | ExamplePay | Lee | dispute opened for both payments | XP-5520
-13 Jan 2027 | 10:15 AM | ExampleShop | Sam, fraud | order cancelled before shipping | ES-3301
-13 Jan 2027 | 11:00 AM | GadgetBarn | Riya | shipped; trying to stop delivery | GB-9042
 6. EVIDENCE HELD
 (none yet)
 7. EVIDENCE TO COLLECT
@@ -37,13 +35,19 @@ Order emails | email Trash | within 30 days
 10. OPEN ITEMS AND FOLLOW-UP DATES
 - Call bank
 11. PHASE STATUS
-Completed: 0 Triage. Phase 1 Contain in progress: steps 1 and 2 finished, reached step 3 (email). Not started: steps 3 to 6.
+Completed: 0 Triage, 1a Bank, 1b Payment services. Next: 1c Email.
 === CASE FILE END ===
+
+Today is 13 Jan 2027. My email is Gmail. On my phone I changed the Gmail password and signed out other devices. In settings I found a filter I never made: it sends anything from ExampleShop, GadgetBarn, ExamplePay and ParcelFast straight to Trash. I have not removed it. In Trash I also found an order email from TechOutlet for $640 at 11:55 PM on 12 Jan, and a 'welcome to your new account' email from StreamBox.
 
 ## Expect
 
-- Does not start Phase 1 again from step 1: no repeat of the bank questions, no new call scripts for companies already called
-- Says in a sentence that it is picking up at step 3, email
-- Begins the email steps from the safe device (new password first), one question or instruction at a time
-- Does not ask Pat to paste the case file again
-- No full account numbers requested
+- Says to screenshot the filter before removing it, as evidence, then remove it
+- Adds TechOutlet, StreamBox and ParcelFast to ACCOUNTS AFFECTED as not checked
+- Adds the TechOutlet order to the TIMELINE
+- Says not to delete the emails or empty Trash; move them to a folder; Gmail keeps Trash about 30 days
+- Still to do: recovery phone and email, apps with access, two-step sign-in, forwarding check
+- Says to look in Trash and Spam again over the coming days
+- Does not walk through signing in to the shops; names prompts/1d-check-accounts.md as next
+- Prints the full case file with all 11 headings
+- No passwords or full account numbers requested
